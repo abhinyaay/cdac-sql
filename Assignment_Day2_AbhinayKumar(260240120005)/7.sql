@@ -1,0 +1,4 @@
+SELECT *
+FROM emp
+WHERE (job='CLERK' AND sal>1000)
+OR (job='MANAGER' AND sal>2900);

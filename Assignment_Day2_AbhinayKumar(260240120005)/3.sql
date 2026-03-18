@@ -1,0 +1,4 @@
+SELECT *
+FROM emp
+WHERE sal < 1000
+AND comm IS NULL;

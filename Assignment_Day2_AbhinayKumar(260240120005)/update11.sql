@@ -1,0 +1,2 @@
+DELETE FROM courses
+WHERE fee<1000;

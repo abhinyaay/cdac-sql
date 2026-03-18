@@ -1,0 +1,4 @@
+SELECT *
+FROM emp
+WHERE deptno = 20
+AND job IN ('CLERK','MANAGER');

@@ -1,0 +1,4 @@
+SELECT *
+FROM emp
+WHERE job='SALESMAN'
+AND deptno=20;
